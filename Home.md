@@ -27,4 +27,24 @@ await page.context().tracing.stop({ path: 'Test-trace.zip' });
 
 - to view the trace file run: npx playwright show-trace Test-trace.zip
 
+3. Object Selector Examples
 
+//using any object property
+
+await page.click('id=user-name');
+await page.locator('id=user-name').fill('Edison');
+await page.locator('[id=user-name]').fill('Einstein');
+
+//using css selector
+
+await page.locator('#login-button').click();
+
+//using xpath selector
+
+await page.locator('xpath=//input[@name="password"]').fill('Faraday');
+await page.locator('//input[@name="password"]').fill('Saturday');
+
+//using text selector
+
+await page.locator('text=Login').click();
+await page.locator('input:has-text("Login")').click(); 
