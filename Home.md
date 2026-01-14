@@ -25,6 +25,6 @@ await page.context().tracing.start({ screenshots: true, snapshots: true });
 
 await page.context().tracing.stop({ path: 'Test-trace.zip' });
 
-
+- to view the trace file run: npx playwright show-trace Test-trace.zip
 
 
