@@ -1,1 +1,17 @@
 Welcome to the Playwright_Automation_VScode wiki!
+1. Installation:
+- Install Node JS
+- Install IDE VS Code
+- run "npm init playwright@latest"
+- Setup github for the yml file and set true during the setup
+
+=> Check playwright version "npm playwright -v"
+=> For help run "npx playwright -h"
+
+Setup the IDE
+- Install Microsoft Playwright Extension "Playwright test for VSCode"
+- From View->Command Palette type Playwright and install all the browser ext
+
+
+
+
