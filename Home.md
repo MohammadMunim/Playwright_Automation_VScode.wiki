@@ -14,7 +14,9 @@ Setup the IDE
 
 2. Adding Trace
 - Start
+
 // adding trace options
+
 await context.tracing.start(
   { 
     screenshots: true, 
@@ -22,8 +24,10 @@ await context.tracing.start(
   });
 
 - Stop
+
 // stop tracing and export it into a zip archive
-  await context.tracing.stop({ path: 'Test-trace.zip' });
+
+await context.tracing.stop({ path: 'Test-trace.zip' });
 
 
 
