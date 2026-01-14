@@ -17,17 +17,13 @@ Setup the IDE
 
 // adding trace options
 
-await context.tracing.start(
-  { 
-    screenshots: true, 
-    snapshots: true 
-  });
+await page.context().tracing.start({ screenshots: true, snapshots: true });
 
 - Stop
 
 // stop tracing and export it into a zip archive
 
-await context.tracing.stop({ path: 'Test-trace.zip' });
+await page.context().tracing.stop({ path: 'Test-trace.zip' });
 
 
 
